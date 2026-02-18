@@ -1,0 +1,14 @@
+[
+  {
+    "source": "Manual Example",
+    "resume_preview": "\n    Jane Doe\n    Email: jane.doe@example.com\n    \n    EXPERIENCE: 10 years in Data Science\n    \n   ...",
+    "extracted_data": {
+      "name": "",
+      "email": "",
+      "skills": [],
+      "experience_years": 0,
+      "education": []
+    },
+    "extraction_success": false
+  }
+]

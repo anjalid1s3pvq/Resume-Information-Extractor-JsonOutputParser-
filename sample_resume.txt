@@ -1,0 +1,42 @@
+John Smith
+Email: john.smith@example.com
+Phone: (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 8 years of expertise in full-stack development.
+Passionate about building scalable applications and mentoring junior developers.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, JavaScript, Java, SQL
+- Frameworks: Django, React, Spring Boot, FastAPI
+- Databases: PostgreSQL, MongoDB, Redis
+- Tools & Platforms: Git, Docker, Kubernetes, Jenkins, AWS, Azure
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechFlow Inc. | Jan 2020 - Present
+- Led development of microservices architecture serving 1M+ users
+- Mentored team of 5 junior developers
+- Improved system performance by 40% through optimization
+- Architected cloud migration to AWS
+
+Software Engineer | StartUp Solutions | Jun 2018 - Dec 2019
+- Built REST APIs using Flask and Django frameworks
+- Implemented automated testing pipeline reducing bugs by 60%
+- Led database migration from MySQL to PostgreSQL
+- Reduced deployment time from 2 hours to 10 minutes
+
+Junior Developer | Web Solutions Ltd. | Jul 2016 - May 2018
+- Developed responsive front-end features using React and Vue.js
+- Fixed critical bugs and improved code quality
+- Participated in daily code reviews and pair programming
+
+EDUCATION
+Bachelor of Science in Computer Science | State University | 2016
+Advanced Cloud Architecture Certification | AWS Academy | 2021
+Machine Learning Specialization | Coursera | 2022
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Kubernetes Administrator (CKA)
+- Professional Scrum Master (PSM I)
